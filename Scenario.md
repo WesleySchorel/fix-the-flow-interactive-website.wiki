@@ -1,1 +1,3 @@
 Scenario: Stel je wilt een indruk van de toegankelijkheid van jouw website krijgen of de toegankelijkheid op het gebied van Bedienbaarheid verbeteren dus je gaat opzoek naar een criteria over navigeren door content.
+
+Scenario: Stel je wilt een indruk van de toegankelijkheid van jouw website krijgen of de toegankelijkheid op het gebied van Bedienbaarheid verbeteren dus je gaat opzoek naar een criteria over navigeren door content terwijl je op een telefoon aan het browsen bent.
