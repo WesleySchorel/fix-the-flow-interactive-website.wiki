@@ -1,3 +1,4 @@
+#Micro-interactie die het mogelijk maakt om de toegankelijkheids eisen van de WCAG te volgen door een oplopende progressie bar.
 
 ## User Story
 De userstory die ik heb gekozen voor deze deeltaak is: "Als gebruiker wil ik een soort interactieve checklist kunnen bijhouden over de wettelijke toegankelijkheidsrichtlijnen voor mijn eigen website"
