@@ -6,7 +6,7 @@ Stel je wilt een indruk van de toegankelijkheid van jouw website krijgen of de t
 
 Om bij deze pagina te komen zal de gebruiker vanaf de landings pagina naar de pagina van de checklist moeten navigeren. Hiervoor zijn er twee mogelijkheden toegevoegd: Een button die je direct naar de checklist zal brengen en een optie in het navigatie menu die je naar de checklist zal brengen. Je komt op een pagina die een checklist bevat. Je kunt de richtlijnen waaraan de website voldoet aan vinken zodat de progressiebar oploopt. Als bij alle richtlijnen van de WCAG de progressiebar volledig ingevuld is zal je doorgestuurd worden naar een pagina met confetti.
 
-![image](https://user-images.githubusercontent.com/112857487/213445414-f6569fc9-51f5-46c7-a45c-5e3ed41e6e3f.png)
+![image](https://user-images.githubusercontent.com/112857487/213445650-19be49b8-cc2e-4546-916a-e742f00d45f4.png)
 
 ![image](https://user-images.githubusercontent.com/112857487/213445449-6850b3b9-084c-4425-887f-2b1e8e214232.png)
 
