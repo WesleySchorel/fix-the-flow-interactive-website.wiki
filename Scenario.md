@@ -1,4 +1,6 @@
 
+## User Story
+De userstory die ik heb gekozen voor deze deeltaak is: "Als gebruiker wil ik een soort interactieve checklist kunnen bijhouden over de wettelijke toegankelijkheidsrichtlijnen voor mijn eigen website"
 
 ## Scenario: 
 Stel je wilt een indruk van de toegankelijkheid van jouw website krijgen of de toegankelijkheid op het gebied van Bedienbaarheid verbeteren dus je gaat opzoek naar een checklist waarin je criteria kan vinden waaraan jouw website moet voldoen om aan alle richtlijnen te voldoen.
